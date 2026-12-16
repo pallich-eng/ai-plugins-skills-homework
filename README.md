@@ -4,7 +4,7 @@
 
 | Завдання | Матеріали |
 |---|---|
-| 1. Музичний трек | *буде додано* |
+| 1. Музичний трек | [«Мамонт у моніторі»](https://suno.com/song/d1eebb06-4398-478e-b121-b7c1f3056b7e?sh=rrOy1iJq0dZBVAeP) (Suno) - пісня про користь комп'ютерних ігор в житті сучасних чоловіків |
 | 2. ТОП-20 AI-плагінів | [plugins-research.md](plugins-research.md) |
 | 3. Власна AI-навичка | [SKILL.md](.claude/skills/doc-study-helper/SKILL.md), [тест 1](skill-tests/result-1.md), [тест 2](skill-tests/result-2.md) |
 | 4. DeepSeek Harness + GitHub | *буде додано* |
